@@ -1,0 +1,230 @@
+.booth-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 60px auto;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.booth-title {
+  font-size: 30px;
+  color: #003399;
+  margin-bottom: 5px;
+}
+
+.booth-subtitle {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.booth-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* 🧭 Sticky header (always visible while scrolling) */
+.booth-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: #003399;
+  color: white;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.booth-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+/* ✨ Hover effect for party rows */
+.booth-table tbody tr {
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.booth-table tbody tr:hover {
+  background-color: #e8f0ff; /* Soft blue highlight */
+  transform: scale(1.02); /* Slight enlargement */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+}
+
+/* Optional: increase height slightly for pop-up feel */
+.booth-table tbody tr:hover td {
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+/* ✅ Sl. No. Column */
+.serial-no {
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  width: 60px;
+}
+
+/* Party Symbol */
+.party-symbol {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+/* Party Name */
+.party-name {
+  font-weight: 600;
+  color: #222;
+}
+
+/* Info text */
+.party-info {
+  text-align: left;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Vote Button */
+.vote-btn {
+  background-color: #0073e6;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.vote-btn:hover {
+  background-color: #0055b3;
+  transform: scale(1.05);
+}
+
+.vote-btn:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+/* Selected / Voted row */
+.selected-row {
+  background-color: #e8ffe8;
+  transform: scale(1.01);
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0, 128, 0, 0.1);
+}
+
+/* Voted Message */
+.voted-message {
+  margin-top: 25px;
+  font-weight: 500;
+  color: #006600;
+  background: #e8ffe8;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 2px 8px rgba(0, 128, 0, 0.1);
+}
+/* ✅ Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ✅ Popup Box */
+.popup-box {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: popUp 0.3s ease-in-out;
+}
+
+.popup-box h3 {
+  color: #003399;
+  margin-bottom: 10px;
+}
+
+.popup-symbol {
+  width: 80px;
+  height: 80px;
+  margin: 10px 0;
+}
+
+.popup-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.confirm-btn {
+  background-color: #007a00;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.confirm-btn:hover {
+  transform: scale(1.05);
+  background-color: #009900;
+}
+
+.cancel-btn {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.cancel-btn:hover {
+  transform: scale(1.05);
+  background-color: #ff1a1a;
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popUp {
+  from {
+    transform: scale(0.8);
+  }
+  to {
+    transform: scale(1);
+  }
+}

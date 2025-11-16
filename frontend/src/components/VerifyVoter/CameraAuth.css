@@ -1,0 +1,85 @@
+.camera-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #fff;
+    font-family: "Poppins", sans-serif;
+    color: #222;
+}
+
+.camera-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+}
+
+.camera-card:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.camera-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #004aad;
+}
+
+.camera-video {
+    width: 100%;
+    border-radius: 15px;
+    border: 2px solid #004aad;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.camera-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #004aad;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 74, 173, 0.3);
+}
+
+.btn:hover {
+    background: #003890;
+    box-shadow: 0 6px 15px rgba(0, 74, 173, 0.4);
+    transform: scale(1.03);
+}
+
+.camera-status {
+    font-size: 0.95rem;
+    margin-top: 15px;
+    min-height: 25px;
+    color: #333;
+}
+
+@media (max-width: 480px) {
+    .camera-card {
+        width: 90%;
+        padding: 25px 15px;
+    }
+
+    .camera-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

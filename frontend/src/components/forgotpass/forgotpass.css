@@ -1,0 +1,59 @@
+.forgot-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: "Poppins", sans-serif;
+}
+
+.forgot-title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #004aad;
+}
+
+.forgot-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1.5px solid #d0d0d0;
+    margin: 12px 0;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.forgot-input:focus {
+    border-color: #004aad;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 74, 173, 0.2);
+}
+
+.forgot-btn {
+    width: 100%;
+    background: #004aad;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.forgot-btn:hover {
+    background: #003984;
+}
+
+.forgot-step {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 14px;
+}
